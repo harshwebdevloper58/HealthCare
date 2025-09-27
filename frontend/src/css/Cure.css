@@ -1,0 +1,58 @@
+.cure-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  background-color: #e6f4ea;
+  padding: 4rem 2rem;
+}
+
+.cure-box {
+  background-color: #ffffff;
+  padding: 3rem 4rem;
+  width: 80%;
+  max-width: 900px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+  border-radius: 0; /* Remove round corners */
+}
+
+.cure-box h2 {
+  color: #2f855a;
+  margin-bottom: 2rem;
+  font-size: 2rem;
+  text-align: center;
+}
+
+.cure-steps {
+  margin-top: 1.5rem;
+  padding-left: 2rem;
+  font-size: 1.1rem;
+  color: #22543d;
+  line-height: 1.8;
+}
+
+.cure-steps li {
+  margin-bottom: 1rem;
+}
+
+.step-number {
+  font-weight: bold;
+  margin-right: 0.5rem;
+  color: #276749;
+}
+
+.back-button {
+  display: inline-block;
+  margin: 3rem auto 0;
+  padding: 0.75rem 2rem;
+  background-color: #2f855a;
+  color: #fff;
+  font-weight: bold;
+  text-decoration: none;
+  text-align: center;
+  transition: background-color 0.3s;
+}
+
+.back-button:hover {
+  background-color: #276749;
+}

@@ -1,0 +1,8 @@
+{
+  "Fever+Body Pain": "You may have a viral infection. Rest and monitor temperature. Consult a doctor if it persists.",
+  "Cough+Fever": "Could be a cold or flu. Stay hydrated and rest. See a doctor if it worsens.",
+  "Stomach Pain+Diarrhea": "Possibly a stomach infection. Drink fluids and eat light meals. Visit doctor if severe.",
+  "Fatigue": "Mild fatigue. Rest and maintain good nutrition.",
+  "Shortness of Breath": "Severe symptom. Visit doctor immediately!",
+  "default": "Rest, drink fluids, and take home remedies as needed."
+}

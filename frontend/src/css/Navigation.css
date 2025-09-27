@@ -1,0 +1,55 @@
+:root {
+  --primary-green: #4CAF50;
+  --background-white: #ffffff;
+}
+
+/* NavBar container */
+.nav-bar {
+  background-color: var(--primary-green);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  color: white;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+}
+
+/* Logo / Brand name */
+.nav-logo {
+  font-size: 1.3rem;
+  font-weight: bold;
+  color: white;
+}
+
+/* Links container */
+.nav-links a {
+  color: white;
+  margin: 0 10px;
+  text-decoration: none;
+  font-weight: 500;
+  padding: 5px 10px;
+  border-radius: 5px;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Hover effect matches button style */
+.nav-links a:hover {
+  background-color: white;
+  color: var(--primary-green);
+}
+
+/* For mobile view */
+@media screen and (max-width: 600px) {
+  .nav-bar {
+    flex-direction: column;
+  }
+
+  .nav-links {
+    margin-top: 10px;
+  }
+
+  .nav-links a {
+    display: inline-block;
+    margin: 5px;
+  }
+}

@@ -1,0 +1,69 @@
+/* SignIn.css */
+
+.signin-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #e8f5e9; /* light green background */
+}
+
+.signin-form {
+  background-color: white;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  width: 350px;
+  text-align: center;
+  transition: transform 0.3s;
+}
+
+.signin-form:hover {
+  transform: translateY(-5px); /* subtle hover lift */
+}
+
+.signin-form h2 {
+  margin-bottom: 20px;
+  color: #4caf50; /* green heading to match theme */
+  font-weight: bold;
+}
+
+.signin-form label {
+  display: block;
+  text-align: left;
+  margin: 10px 0 5px;
+  font-weight: bold;
+  color: #333;
+}
+
+.signin-form input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  outline: none;
+  font-size: 16px;
+  transition: border-color 0.3s;
+}
+
+.signin-form input:focus {
+  border-color: #4caf50; /* green focus border */
+  box-shadow: 0 0 5px rgba(76, 175, 80, 0.5);
+}
+
+.signin-form button {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  background-color: #4caf50; /* green button */
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.signin-form button:hover {
+  background-color: #45a049; /* darker green on hover */
+}
